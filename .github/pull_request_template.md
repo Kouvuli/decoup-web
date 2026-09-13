@@ -1,7 +1,7 @@
 ## Change
 
 Describe the problem and resulting behavior. Link the issue/spec when applicable.
-Title format: `type(scope): DE-123 description`.
+Title format: `type(scope): DU-123 description`.
 
 ## Validation
 

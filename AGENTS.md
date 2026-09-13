@@ -42,7 +42,7 @@ For upstream skill refresh/discovery requests, use `.agents/skills/update-matt-p
 
 Use `decoup-fe-to-spec` and `decoup-fe-to-ticket` for DecoUp planning. Read `docs/agents/planning.json` and `docs/agents/issue-tracker.md`. Canonical specs live in the configured sibling decoup-specs checkout; these workflows may write this repo's scoped specs there after reading its AGENTS.md. Cross-scope changes require explicit scope approval. Discovery stays in .scratch; Trello drafts/sync records live in .scratch/trello. Trello is intended but disabled until MCP, verified destination IDs and publication approval exist.
 
-Delivery hierarchy is Epic → Feature → User Story → Acceptance Criterion → repo-owned ticket. Trello cards are tickets, not copies of Epics or Stories; preserve verified `DE-` keys separately from stable local draft IDs.
+Delivery hierarchy is Epic → Feature → User Story → Acceptance Criterion → repo-owned ticket. Trello cards are tickets, not copies of Epics or Stories; preserve verified `DU-<card number>` keys separately from stable local draft IDs.
 
 Preserve these custom routing/configuration choices when running setup or updating upstream. Explicit upstream to-spec/to-tickets requests must follow central-source and publication safeguards; recommend the project-owned adaptation rather than silently launching a different user-only skill. Never create a second canonical local spec.
 

@@ -8,7 +8,7 @@ Use `$decoup-fe-to-spec`. Specifications live under the configured sibling `deco
 
 ## Implementation tickets
 
-Use `$decoup-fe-to-ticket`. Stage `.scratch/trello/<local-ticket-id>/draft.md` and `sync.json`, mapped to the Epic, Feature revision, Stories and Acceptance Criteria. Store a verified human-facing `DE-` key separately; never guess it. A local write is a draft, not Trello publication. Follow the central docs/trello.md for destination verification, explicit approval, shareable source requirements, managed content and duplicate-safe retries. No tokens in files.
+Use `$decoup-fe-to-ticket`. Stage `.scratch/trello/<local-ticket-id>/draft.md` and `sync.json`, mapped to the Epic, Feature revision, Stories and Acceptance Criteria. Store the verified human-facing `DU-<card number>` key separately; never guess it. A local write is a draft, not Trello publication. Follow the central docs/trello.md for destination verification, explicit approval, shareable source requirements, managed content and duplicate-safe retries. No tokens in files.
 
 The sync state (draft/blocked/uncertain/published) is separate from execution status (ready-for-agent/in-progress/done). Only a current approved spec and approved breakdown make a ticket eligible for implementation. Record acceptance evidence before done. Trello list mappings and external completion updates need explicit configuration/authorization; never infer them from list names.
 

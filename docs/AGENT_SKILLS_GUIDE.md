@@ -298,7 +298,7 @@ These are independently editable project-owned adaptations, not wrappers that in
 - **What / when:** Break an approved Feature into small repo-owned tickets mapped to its Epic, revision, Stories, and Acceptance Criteria; stage drafts and later publish specifically approved Trello cards.
 - **Dependencies / related:** Requires the configured decoup-specs checkout and its authoring/workflow/Trello docs. Related: decoup-fe-to-spec and implement. Actual publishing needs connected, verified Trello read/search/create/update capabilities; drafting does not. No upstream orchestration skill is automatically invoked.
 - **Read/edit:** [`.agents/skills/decoup-fe-to-ticket/SKILL.md`](../.agents/skills/decoup-fe-to-ticket/SKILL.md); exact path: `/home/kali/Desktop/DecoUp/decoup-web/.agents/skills/decoup-fe-to-ticket/SKILL.md`. Invocation metadata lives alongside it in agents/openai.yaml. Settings belong in docs/agents/planning.json, not in copied upstream files.
-- **May create/update:** `.scratch/trello/<local-ticket-id>/draft.md` and `sync.json`; later verified Trello cards with Epic/Feature/Story/Acceptance mappings. Verified `DE-` keys are stored separately and never guessed. Does not modify canonical requirements.
+- **May create/update:** `.scratch/trello/<local-ticket-id>/draft.md` and `sync.json`; later verified Trello cards with Epic/Feature/Story/Acceptance mappings. Verified `DU-<card number>` keys are stored separately and never guessed. Does not modify canonical requirements.
 - **Do not use for:** Product implementation, creating boards, blind retrying card creation, automatic publishing on MCP connection, or treating localhost as a collaborator-accessible spec link.
 
 ## Editing and upgrading safely

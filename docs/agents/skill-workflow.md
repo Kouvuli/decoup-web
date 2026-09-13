@@ -49,7 +49,7 @@ Added unchanged pinned Hallmark and Impeccable skill folders with their supporti
 
 ## Delivery hierarchy update — 2026-09-08
 
-The project-owned spec/ticket adapters now use Epic → Feature → User Story → Acceptance Criterion → repo-owned ticket. This prevents oversized Feature specs and maps each Trello card to canonical IDs without duplicating requirements. Stable local ticket IDs remain the pre-publication reconciliation key; verified human-facing `DE-` keys are stored separately and never guessed. Matt's upstream skills remain unchanged.
+The project-owned spec/ticket adapters now use Epic → Feature → User Story → Acceptance Criterion → repo-owned ticket. This prevents oversized Feature specs and maps each Trello card to canonical IDs without duplicating requirements. Stable local ticket IDs remain the pre-publication reconciliation key; verified human-facing `DU-<card number>` keys are stored separately and never guessed. Matt's upstream skills remain unchanged.
 
 ## FE spec question rounds — 2026-09-09
 

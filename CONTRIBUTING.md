@@ -24,9 +24,9 @@ No `git-flow` extension is used; these are ordinary Git branches and pull reques
 | --- | --- | --- | --- |
 | `main` | — | — | Production-ready releases |
 | `develop` | `main` | `main` through `release/*` | Next release integration |
-| `feature/DE-123-short-name` | `develop` | `develop` | Feature, fix, chore, or documentation ticket |
-| `release/DE-123-v1.2.0` | `develop` | `main` | Release stabilization only |
-| `hotfix/DE-123-short-name` | `main` | `main` | Urgent production fix |
+| `feature/DU-123-short-name` | `develop` | `develop` | Feature, fix, chore, or documentation ticket |
+| `release/DU-123-v1.2.0` | `develop` | `main` | Release stabilization only |
+| `hotfix/DU-123-short-name` | `main` | `main` | Urgent production fix |
 | `support/1.x` | a release tag | — | Optional maintained release line |
 
 1. Open one pull request per ticket. Link the issue/spec and include validation
@@ -41,14 +41,14 @@ No `git-flow` extension is used; these are ordinary Git branches and pull reques
    separate ticketed pull requests.
 
 Commit subjects and PR titles use Conventional Commits and a verified ticket ID:
-`type(scope): DE-123 description`. Scope is optional; `!` marks a breaking change.
+`type(scope): DU-123 description`. Scope is optional; `!` marks a breaking change.
 Allowed types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`,
 `build`, `ci`, `chore`, `revert`. Examples:
 
 ```text
-feat(booking): DE-123 add availability lookup
-fix(api)!: DE-124 reject the old request shape
-chore(release): DE-125 release 1.2.0
+feat(booking): DU-123 add availability lookup
+fix(api)!: DU-124 reject the old request shape
+chore(release): DU-125 release 1.2.0
 ```
 
 The commit-msg hook enforces local subjects; CI enforces PR titles because the

@@ -18,4 +18,4 @@ The hierarchy is Epic → Feature → User Story → Acceptance Criterion → re
 
 Connect MCP, read the available capabilities and real board/list IDs, verify the list belongs to the intended board, fill configuration and enable it. Supply a real accessible source/view URL or explicitly approve a snapshot attachment; localhost links do not work for collaborators. Credentials remain in MCP.
 
-Then invoke the ticket skill to reconcile/publish the exact approved set. It preserves stable local ticket IDs, stores any verified human-facing `DE-09901` key separately, guards against duplicate retries, records verified card URLs, and leaves failures explicit. It never guesses the next `DE-` key. No background synchronization is installed.
+Then invoke the ticket skill to reconcile/publish the exact approved set. It preserves stable local ticket IDs, stores the verified human-facing `DU-<card number>` key separately, guards against duplicate retries, records verified card URLs, and leaves failures explicit. It never guesses the next `DU-` key. No background synchronization is installed.
