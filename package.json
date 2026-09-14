@@ -11,15 +11,22 @@
     "npm": ">=10"
   },
   "scripts": {
+    "build": "npm run build --workspace @decoup/web",
+    "dev": "npm run dev --workspace @decoup/web",
+    "test": "tsx --test apps/web/src/modules/marketplace/internal/catalog.test.ts apps/web/src/modules/marketplace/internal/marketplace-view.test.tsx",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "boundaries": "depcruise --config .dependency-cruiser.cjs apps/web/src packages",
-    "check": "npm run typecheck && npm run boundaries"
+    "check": "npm run typecheck && npm run boundaries && npm test"
   },
   "devDependencies": {
     "@types/node": "22.18.6",
     "@types/react": "19.2.18",
     "@types/react-dom": "19.2.7",
     "dependency-cruiser": "17.4.3",
+    "tsx": "4.23.13",
     "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "playwright": "^1.63.0"
   }
 }

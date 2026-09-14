@@ -78,7 +78,7 @@ when a deployment target and release policy exist. Never commit real `.env`
 files, credentials, or scratch drafts. Dependency lockfiles and the Maven wrapper
 belong in Git.
 
-Vendored Hallmark/Impeccable snapshots retain upstream whitespace through
+The vendored Impeccable snapshot retains upstream whitespace through
 `.gitattributes`; conflict marker checks still apply.
 
 References: [GitHub branch protection](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) and [squash merge settings](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/configuring-commit-squashing-for-pull-requests).

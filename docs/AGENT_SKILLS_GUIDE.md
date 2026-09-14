@@ -1,6 +1,6 @@
 # DecoUp Frontend — Agent Skills Guide
 
-For brand reuse across web/mobile, follow [Shared brand, native mobile UI](../../decoup-specs/docs/shared-brand-native-ui.md). Keep web design tools here; mobile consumes approved shared decisions with separately installed Expo skills, not copied web components.
+For brand reuse across web/mobile, follow [Shared brand, native mobile UI](../../decoup-specs/docs/shared-brand-native-ui.md). Web and mobile use SkillUI evidence plus Impeccable design direction; mobile additionally uses Expo guidance, never copied web components.
 
 ## Where can I set that?
 
@@ -318,38 +318,27 @@ Excluded: productivity-only grill-me, teach, wait-what, to-questionnaire; all mi
 
 ## FE design providers and adapter
 
-See [FE design workflow](agents/frontend-design-skills.md) and [external provenance](agents/external-skills-source.json). Local means repository scope, not necessarily manual invocation. The three additions allow matching-task selection/direct invocation; no implicit invocation policy was disabled. User-only spec/ticket workflows stay manual.
+See [FE design workflow](agents/frontend-design-skills.md) and [external provenance](agents/external-skills-source.json). Local means repository scope, not necessarily manual invocation. SkillUI and Impeccable allow matching-task selection/direct invocation; user-only spec/ticket workflows stay manual.
 
-Recommended flow: optional SkillUI extraction **or** Hallmark study → Impeccable shape as needed → decoup-fe-to-spec → exact-revision approval → decoup-fe-to-ticket → explicitly authorized implement/tdd with **one** visual lead → appropriate audit/critique → approved polish → code-review. Never run all design commands just because they are installed.
+Recommended flow: optional SkillUI extraction → Impeccable shape → decoup-fe-to-spec → exact-revision approval → decoup-fe-to-ticket → explicitly authorized implement/tdd with Impeccable design direction → audit/critique → approved polish → code-review. Run only the stages the task needs.
 
 ### decoup-fe-skillui
 
 - **Invocation:** Model-invoked for matching tasks; also directly invokable with `$decoup-fe-skillui`. Execution remains scoped to the request.
 - **Purpose:** Extract design-system evidence using SkillUI; project-owned adapter, not an upstream skill.
 - **When:** When the user supplies a design-reference URL, repo or owned local directory.
-- **Dependencies / related:** Pinned skillui@1.3.4 CLI, Node 18+, network when needed; CLI is not installed. Related: hallmark study (alternative), impeccable shape and decoup-fe-to-spec.
+- **Dependencies / related:** Pinned skillui@1.3.4 CLI, Node 18+, network when needed; CLI is not installed. Related: impeccable shape and decoup-fe-to-spec.
 - **Read/edit path:** `/home/kali/Desktop/DecoUp/decoup-web/.agents/skills/decoup-fe-skillui/SKILL.md`.
 - **Customization:** Edit this project-owned adapter directly; register changes in local-skills.json.
 - **May create/update:** Temporary extraction output; reviewed docs/design/references/<source>.md; authorized visual decisions in DESIGN.md.
 - **Do not use for:** Global installation, generated CLAUDE.md, default skill-generation mode, pixel cloning, automatic browser capture or product implementation.
-
-### hallmark
-
-- **Invocation:** Model-invoked for matching tasks; also directly invokable with `$hallmark`. Execution remains scoped to the request.
-- **Purpose:** Study or create a distinctive visual structure; audit existing UI for visual anti-patterns.
-- **When:** Study before design; new FE UI only on an implementation request; audit for a read-only punch list.
-- **Dependencies / related:** Bundled references/ are included; no direct skill dependency. Related: prototype, impeccable (alternative lead), implement and code-review.
-- **Read/edit path:** `/home/kali/Desktop/DecoUp/decoup-web/.agents/skills/hallmark/SKILL.md`.
-- **Customization:** Read the installed original and adjacent references; create a differently named project-owned copy for custom behavior. Keep the pinned original untouched.
-- **May create/update:** Optional design.md study handoff; approved UI changes or audit findings. Canonical specs stay central.
-- **Do not use for:** Automatically replacing an existing visual system, paid-template cloning, backend/mobile work or treating its theme advice as authorization to redesign.
 
 ### impeccable
 
 - **Invocation:** Model-invoked for matching tasks; also directly invokable with `$impeccable`. Execution remains scoped to the request.
 - **Purpose:** Consolidated UX/design workflow with shape, audit, critique, polish and other subcommands.
 - **When:** Plan UI before spec approval; review/refine an existing authorized FE surface.
-- **Dependencies / related:** Bundled reference/ and scripts/ included. Launcher may acquire or reuse an engine: runtime activation is deferred. Related: hallmark (alternative lead), spec/ticket and code-review.
+- **Dependencies / related:** Bundled reference/ and scripts/ included. Launcher may acquire or reuse an engine: runtime activation is deferred. Related: SkillUI evidence, spec/ticket and code-review.
 - **Read/edit path:** `/home/kali/Desktop/DecoUp/decoup-web/.agents/skills/impeccable/SKILL.md`.
 - **Customization:** Read the installed original and adjacent references; create a differently named project-owned copy for custom behavior. Keep the pinned original untouched.
 - **May create/update:** When requested: PRODUCT.md, DESIGN.md, surface briefs, design findings and approved UI refinements. No documents were invented by installing it.

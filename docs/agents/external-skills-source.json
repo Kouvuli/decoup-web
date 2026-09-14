@@ -4,16 +4,6 @@
   "managedSeparatelyFrom": "Matt Pocock updates",
   "skills": [
     {
-      "name": "hallmark",
-      "provider": "Hallmark",
-      "repository": "https://github.com/Nutlope/hallmark",
-      "commit": "13ac0ec7e148655948100b6396439e481361d690",
-      "sourcePath": "skills/hallmark",
-      "installedPath": ".agents/skills/hallmark/SKILL.md",
-      "upstreamFilesModified": false,
-      "license": ".agents/HALLMARK_LICENSE"
-    },
-    {
       "name": "impeccable",
       "provider": "Impeccable",
       "repository": "https://github.com/pbakaus/impeccable",

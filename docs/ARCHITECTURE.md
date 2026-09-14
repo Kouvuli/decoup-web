@@ -2,7 +2,7 @@
 
 ## Today
 
-One Next.js + TypeScript application in a small npm workspace for the web side of a mobile-first product. Web app and landing-page requirements are distinguished by spec surface, without adding another runnable app yet. No microfrontends, BFF, backend business logic or mobile runtime. There are no UI screens; `src/app/` is reserved for App Router composition. The app is deliberately not runnable until an approved request supplies a root layout and page.
+One runnable Next.js + TypeScript application in a small npm workspace for the web side of a mobile-first product. Web app and landing-page requirements are distinguished by spec surface, without adding another runnable app. No microfrontends, BFF, backend business logic or mobile runtime. DU-17 supplies the first App Router composition: anonymous marketplace browse and Listing detail routes backed by an isolated UI fixture until the owner API contract is available.
 
 ```text
 apps/web/src/app → apps/web/src/modules/<domain>/index.ts → packages/* public exports
@@ -32,6 +32,6 @@ Microservice extraction is not automatic: deployment, consistency, observability
 
 ## Tooling baseline
 
-Pinned Next.js 16.3.4, React 19.2.8 and TypeScript 5.9.3; npm lockfile supplies reproducibility. TypeScript 5.9 and dependency-cruiser 17.4.3 are deliberately conservative, compatible choices, not claims to be the newest release. Use Node 22 LTS or newer compatible LTS for future work; checks also support this machine's Node 20.19.4. No runtime tests or browser tests exist because no product behavior exists.
+Pinned Next.js 16.3.4, React 19.2.8 and TypeScript 5.9.3; npm lockfile supplies reproducibility. TypeScript 5.9 and dependency-cruiser 17.4.3 are deliberately conservative, compatible choices, not claims to be the newest release. Use Node 22 LTS or newer compatible LTS for future work; checks also support this machine's Node 20.19.4. The marketplace catalog has focused Node tests at its public module seam; broader browser automation waits for more product behavior.
 
 Primary references: [Next.js structure](https://nextjs.org/docs/app/getting-started/project-structure), [Next.js setup requirements](https://nextjs.org/docs/app/getting-started/installation), [dependency-cruiser rules](https://github.com/sverweij/dependency-cruiser/blob/main/doc/rules-reference.md).

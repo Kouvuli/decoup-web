@@ -1,23 +1,23 @@
-# FE design skills
+# FE design flow
 
-These additions are FE-only. They support web app and landing-page work; installation does not authorize building a screen. Backend and mobile skill installations are unchanged.
+SkillUI provides reference evidence and Impeccable owns the web design workflow. Installation does not authorize building a screen.
 
-## Choose the job, not three competing design directors
+## Flow
 
-1. Optional reference study: use `$decoup-fe-skillui` for extracted token/code evidence, or `$hallmark study <source>` for qualitative structure and visual direction. Sources must be explicitly selected and appropriate to reuse; study is not a pixel-cloning request.
-2. Use `$impeccable shape <surface>` to discuss UX and design decisions when useful. Reuse existing CONTEXT.md, ADRs and canonical spec facts. Do not invent product truth to populate PRODUCT.md.
+1. When a user supplies a reference website, repository or local frontend, use `$decoup-fe-skillui` to extract bounded design evidence. A reference is not permission to clone pixels or proprietary assets.
+2. Give the reviewed evidence to `$impeccable shape <surface>` for UX and design decisions. Reuse CONTEXT.md, ADRs and canonical spec facts; do not invent product truth to populate PRODUCT.md.
 3. Record agreed requirements/design in `$decoup-fe-to-spec`, approve the exact revision, then `$decoup-fe-to-ticket`.
-4. For an explicitly requested implementation ticket, use implement/tdd for behavior and choose ONE visual lead: Hallmark for a distinct new visual structure, or Impeccable for a coordinated UX/design-system workflow. Neither overrides an approved brief, established design, accessibility or repo boundaries.
-5. After code exists, use `hallmark audit` for visual anti-pattern findings or `impeccable audit/critique` for the relevant technical/UX review. Apply only agreed fixes; `impeccable polish` is a refinement request, not an automatic redesign. Finish with code-review and acceptance evidence.
+4. For an explicitly requested implementation ticket, use implement/tdd for behavior and Impeccable for design direction. It does not override an approved brief, established design, accessibility or repo boundaries.
+5. After code exists, use `impeccable audit/critique`, apply only agreed fixes, and use `impeccable polish` only when refinement is requested. Finish with code-review and acceptance evidence.
 
 These are suggested handoffs, not a chain of automatic commands. The design skills allow matching-task selection/direct invocation according to their installed metadata; the manual spec/ticket workflows remain manual. No design skill runs in the background.
 
 ## Ownership and updating
 
 - Matt's source inventory stays in skills-source.json; his files are unchanged.
-- Hallmark and Impeccable are unchanged pinned third-party skill folders, recorded in external-skills-source.json. Read SKILL.md and adjacent references in each folder. Customize by making a separately named project-owned adaptation, not editing these originals.
+- Impeccable is an unchanged pinned third-party skill folder recorded in external-skills-source.json. Read its SKILL.md and adjacent references. Customize through a separately named project-owned adaptation, not the original.
 - decoup-fe-skillui is project-owned and registered in local-skills.json. Edit its SKILL.md directly.
-- The Matt updater must preserve these three folders, external-skills-source.json and their setup choices. Updating Hallmark/Impeccable or the SkillUI CLI is a separate requested review, not part of updating Matt's repository.
+- The Matt updater must preserve Impeccable, SkillUI's adapter, external-skills-source.json and their setup choices. Updating either provider is a separate requested review, not part of updating Matt's repository.
 
 ## Runtime and side effects
 
@@ -25,7 +25,7 @@ SkillUI has no upstream SKILL.md at the inspected revision. The adapter is insta
 
 Impeccable is now one consolidated skill, not 23 separately installed skills. Its subcommands and supporting references are included. The bundled launcher may download an engine binary or reuse a cached/PATH binary on first use; inspect/approve runtime acquisition and verify the actual version before execution. Pinning the skill commit alone does not pin whichever cached executable it may find. No launcher, native hooks, browser extension, pin shortcut or live bridge was activated here. Request those capabilities separately if needed. Do not run a broad installer that edits other harnesses or global locations.
 
-Hallmark and Impeccable can be read without invoking an external API. Their optional asset/browser/runtime workflows still need available tools and appropriate authorization; never claim unavailable checks passed. Honor the active host's browser-testing rules.
+Impeccable can be read without invoking an external API. Its optional asset/browser/runtime workflows still need available tools and appropriate authorization; never claim unavailable checks passed. Honor the active host's browser-testing rules.
 
 ## Document authority
 
@@ -33,10 +33,9 @@ AGENTS.md remains the canonical agent instruction file. Canonical feature requir
 
 ## Installation verification
 
-The three required skill identities/descriptions and supporting resource copies were validated. Hallmark and Impeccable compare byte-for-byte with their recorded upstream revisions; Matt's existing 21 skill folders are unchanged. The generic bundled skill validator accepts Impeccable and the SkillUI adapter but flags Hallmark's upstream top-level `version` metadata key. That key is retained to preserve the upstream original; required name/description YAML and catalog ingestion validate independently. This is not a claim that the generic validator passed for Hallmark. Impeccable's launcher executable permission is restored to match its source Git mode, without running it.
+Impeccable and the SkillUI adapter validate, and the Impeccable snapshot matches its recorded upstream revision. Matt's existing 21 skill folders are unchanged. Impeccable's launcher executable permission matches its source Git mode; it was not run during setup.
 
 ### Pinned source links
 
 - [SkillUI source](https://github.com/amaancoderx/npxskillui/tree/bc913a8d3503d6b2a683e4a3ac04ffe7304ac510)
-- [Hallmark source](https://github.com/Nutlope/hallmark/tree/13ac0ec7e148655948100b6396439e481361d690/skills/hallmark)
 - [Impeccable Codex skill](https://github.com/pbakaus/impeccable/tree/831cabee8b4bc1a2b66e5ae22003e9a19b57d464/.agents/skills/impeccable)

@@ -1,11 +1,11 @@
 # Frontend domain boundaries
 
-Each folder is a client-side domain area, not a backend service or microfrontend. `index.ts` is its sole public entry point; `internal/` owns future implementation. All exports are empty today.
+Each folder is a client-side domain area, not a backend service or microfrontend. `index.ts` is its sole public entry point; `internal/` owns implementation. Most modules remain placeholders; marketplace now exposes the public Listing catalog seam introduced by DU-17.
 
 | Module | Scope |
 | --- | --- |
 | identity | Identity and account-facing concerns; authentication policy remains to be decided. |
-| marketplace | Offers for new/used decor items, with listing terminology. |
+| marketplace | Public discovery for new/used decor, furniture and PC-related Listings, including Seller trust and fulfillment summaries. |
 | order | Purchases of marketplace items, distinct from service bookings. |
 | booking | Service offerings and bookings for decor work and PC assembly. |
 | payment | Payment-facing concerns; provider and settlement/refund rules remain undecided. |

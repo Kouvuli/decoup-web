@@ -5,7 +5,7 @@ Structure only for the web application and landing-page scope of a mobile-first 
 ## Layout
 
 ```text
-.agents/skills/          28 skills: 21 Matt + 2 design providers + 5 project-owned
+.agents/skills/          27 skills: 21 Matt + Impeccable + 5 project-owned
 .scratch/               discovery / unpublished Trello drafts
 apps/web/               Next.js + TypeScript skeleton, no screens
 apps/mobile/            README reservation, not an active workspace
@@ -40,7 +40,7 @@ Use `$decoup-fe-to-spec` for canonical specs in `../decoup-specs/specs/frontend/
 
 ### FE design additions
 
-`$decoup-fe-skillui` extracts reference evidence (CLI execution deferred), `$hallmark` studies/designs/audits visual structure, and `$impeccable` provides shape/audit/polish and related commands through one skill. See [FE design workflow and caveats](docs/agents/frontend-design-skills.md). Installed in FE only; protected provider snapshots live in external-skills-source.json. The shared spec reader's Skills view diagrams the optional FE design handoffs.
+`$decoup-fe-skillui` extracts reference evidence (CLI execution deferred), then `$impeccable` provides shape/audit/polish and related design commands through one skill. See [FE design workflow and caveats](docs/agents/frontend-design-skills.md). The protected Impeccable snapshot and SkillUI provenance live in external-skills-source.json.
 
 ## Contributing
 

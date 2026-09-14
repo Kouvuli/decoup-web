@@ -2,6 +2,12 @@
   "name": "@decoup/web",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start"
+  },
   "dependencies": {
     "@decoup/api-client": "*",
     "@decoup/contracts": "*",

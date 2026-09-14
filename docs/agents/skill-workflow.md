@@ -8,7 +8,7 @@ Outputs: root AGENTS.md with one Agent skills block; issue-tracker.md, triage-la
 
 ## Upstream and Codex
 
-The 21 upstream skill folders, including SKILL.md, references, templates and Codex metadata, are copied unchanged from the pinned source recorded in [skills-source.json](skills-source.json). Upstream already supplies `agents/openai.yaml` with explicit-only policy for user-invoked skills. Supporting skills retain automatic discovery. Five project-owned skills are recorded separately in [local-skills.json](local-skills.json), and two third-party design skills in [external-skills-source.json](external-skills-source.json), for a total of 28.
+The 21 upstream skill folders, including SKILL.md, references, templates and Codex metadata, are copied unchanged from the pinned source recorded in [skills-source.json](skills-source.json). Upstream already supplies `agents/openai.yaml` with explicit-only policy for user-invoked skills. Supporting skills retain automatic discovery. Five project-owned skills are recorded separately in [local-skills.json](local-skills.json), and Impeccable is recorded in [external-skills-source.json](external-skills-source.json), for a total of 27.
 
 Upstream slash notation such as `/to-spec` describes a skill, not a shell command. In Codex use `$to-spec` or select the skill. If there is no generic Skill tool, load the local SKILL.md and relevant supporting references. If a host does not discover repo-local skills, explicitly reference the absolute file path; do not claim the skill was installed globally.
 
@@ -45,7 +45,7 @@ The original local setup above is historical. Defaults now use `decoup-fe-to-spe
 
 ## FE design installation — 2026-09-06
 
-Added unchanged pinned Hallmark and Impeccable skill folders with their supporting resources, plus the project-owned decoup-fe-skillui adapter. See frontend-design-skills.md for source, routing, runtime and authority rules. No product dependency, global install, hook, engine execution, extraction or business UI was added. Matt's 21 original folders and all BE/mobile skills remain unchanged. No extra Impeccable command shortcuts were installed.
+Added unchanged pinned Hallmark and Impeccable skill folders with their supporting resources, plus the project-owned decoup-fe-skillui adapter. This historical setup was revised on 2026-09-16: Hallmark was removed, and SkillUI evidence now feeds Impeccable as the sole design workflow. See frontend-design-skills.md for source, routing, runtime and authority rules. No product dependency, global install, hook, engine execution, extraction or business UI was added. No extra Impeccable command shortcuts were installed.
 
 ## Delivery hierarchy update — 2026-09-08
 
