@@ -7,17 +7,17 @@ These additions are FE-only. They support web app and landing-page work; install
 1. Optional reference study: use `$decoup-fe-skillui` for extracted token/code evidence, or `$hallmark study <source>` for qualitative structure and visual direction. Sources must be explicitly selected and appropriate to reuse; study is not a pixel-cloning request.
 2. Use `$impeccable shape <surface>` to discuss UX and design decisions when useful. Reuse existing CONTEXT.md, ADRs and canonical spec facts. Do not invent product truth to populate PRODUCT.md.
 3. Record agreed requirements/design in `$decoup-fe-to-spec`, approve the exact revision, then `$decoup-fe-to-ticket`.
-4. For an explicitly requested implementation ticket, use implement/tdd for behavior and choose ONE visual lead: Hallmark for a distinct new visual structure, or Impeccable for a coordinated UX/design-system workflow. Neither overrides an approved brief, established design, accessibility or repo boundaries.
+4. For an explicitly requested implementation ticket, use implementation/tdd for behavior and choose ONE visual lead: Hallmark for a distinct new visual structure, or Impeccable for a coordinated UX/design-system workflow. Neither overrides an approved brief, established design, accessibility or repo boundaries.
 5. After code exists, use `hallmark audit` for visual anti-pattern findings or `impeccable audit/critique` for the relevant technical/UX review. Apply only agreed fixes; `impeccable polish` is a refinement request, not an automatic redesign. Finish with code-review and acceptance evidence.
 
 These are suggested handoffs, not a chain of automatic commands. The design skills allow matching-task selection/direct invocation according to their installed metadata; the manual spec/ticket workflows remain manual. No design skill runs in the background.
 
 ## Ownership and updating
 
-- Matt's source inventory stays in skills-source.json; his files are unchanged.
+- AI Skill OS skills are pinned in `.ai/lock.yaml` and change only through `ai-skills update`.
 - Hallmark and Impeccable are unchanged pinned third-party skill folders, recorded in external-skills-source.json. Read SKILL.md and adjacent references in each folder. Customize by making a separately named project-owned adaptation, not editing these originals.
 - decoup-fe-skillui is project-owned and registered in local-skills.json. Edit its SKILL.md directly.
-- The Matt updater must preserve these three folders, external-skills-source.json and their setup choices. Updating Hallmark/Impeccable or the SkillUI CLI is a separate requested review, not part of updating Matt's repository.
+- The AI Skill OS never overwrites these three folders (they are project skills to it). Updating Hallmark/Impeccable or the SkillUI CLI is a separate requested review. The OS refused to import both: Impeccable's scripts are blocked by its security scan, Hallmark links outside its skill folder.
 
 ## Runtime and side effects
 
@@ -29,9 +29,11 @@ Hallmark and Impeccable can be read without invoking an external API. Their opti
 
 ## Document authority
 
-AGENTS.md remains the canonical agent instruction file. Canonical feature requirements and HLD/LLD/data modelling stay in decoup-specs. PRODUCT.md may summarize agreed product context and DESIGN.md may document agreed visual conventions, but neither silently replaces accepted specs/ADRs. Source studies are evidence, not project policy. No PRODUCT.md, DESIGN.md or mock UI was manufactured during this installation.
+AGENTS.md remains the canonical agent instruction file. Canonical feature requirements and HLD/LLD/data modelling are the feature items in `.ai/knowledge/requirements/`. PRODUCT.md may summarize agreed product context and DESIGN.md may document agreed visual conventions, but neither silently replaces accepted specs/ADRs. Source studies are evidence, not project policy. No PRODUCT.md, DESIGN.md or mock UI was manufactured during this installation.
 
 ## Installation verification
+
+_Historical (2026-09); the Matt Pocock skills mentioned here were replaced by AI Skill OS skills on 2026-10-07._
 
 The three required skill identities/descriptions and supporting resource copies were validated. Hallmark and Impeccable compare byte-for-byte with their recorded upstream revisions; Matt's existing 21 skill folders are unchanged. The generic bundled skill validator accepts Impeccable and the SkillUI adapter but flags Hallmark's upstream top-level `version` metadata key. That key is retained to preserve the upstream original; required name/description YAML and catalog ingestion validate independently. This is not a claim that the generic validator passed for Hallmark. Impeccable's launcher executable permission is restored to match its source Git mode, without running it.
 
