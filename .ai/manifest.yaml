@@ -1,0 +1,139 @@
+schema: ai-skill-os/manifest/v1
+project:
+  name: decoup-web
+mode: portable
+adapters:
+- agents
+skills:
+- name: acceptance-criteria
+  reason: core skill (always on)
+- name: accessibility
+  reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
+- name: architecture
+  reason: core skill (always on)
+- name: architecture-diff
+  reason: core skill (always on)
+- name: brainstorm
+  reason: core skill (always on)
+- name: ci-cd
+  reason: detected ci:github-actions (.github/workflows/ci.yml)
+- name: code-review
+  reason: core skill (always on)
+- name: debugging
+  reason: core skill (always on)
+- name: delivery
+  reason: core skill (always on)
+- name: documentation
+  reason: core skill (always on)
+- name: domain-modeling
+  reason: core skill (always on)
+- name: frontend-design
+  reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
+- name: frontend-testing
+  reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
+- name: implementation
+  reason: core skill (always on)
+- name: knowledge-first
+  reason: core skill (always on)
+- name: knowledge-update
+  reason: core skill (always on)
+- name: nextjs
+  reason: detected framework:nextjs (apps/web/package.json)
+- name: performance
+  reason: core skill (always on)
+- name: planning
+  reason: core skill (always on)
+- name: react
+  reason: detected framework:react (apps/web/package.json)
+- name: refactoring
+  reason: requested
+- name: requirements
+  reason: core skill (always on)
+- name: research
+  reason: requested
+- name: resolving-merge-conflicts
+  reason: requested
+- name: retrospective
+  reason: core skill (always on)
+- name: search-first
+  reason: core skill (always on)
+- name: security
+  reason: core skill (always on)
+- name: simplicity-guard
+  reason: core skill (always on)
+- name: skill-creator
+  reason: requested
+- name: subagent-development
+  reason: core skill (always on)
+- name: tdd
+  reason: core skill (always on)
+- name: testing
+  reason: core skill (always on)
+- name: triage
+  reason: requested
+- name: verification
+  reason: core skill (always on)
+- name: wayfinder
+  reason: requested
+- name: web-design-guidelines
+  reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
+- name: wizard
+  reason: requested
+- name: next-step
+  reason: added by user
+excluded: []
+hooks:
+- config-protection
+- dangerous-commands
+- dependency-lock
+- project-checks
+- secret-scan
+- sensitive-files
+commands:
+  typecheck:
+    run: npm run check
+    evidence: .github/workflows/ci.yml:38 (typecheck + dependency boundaries)
+requirements:
+  id_prefixes:
+  - DU-FE
+  - DU-SH
+  - DU-EP
+  required_sections:
+    feature:
+    - Problem
+    - Scope
+    - User Stories
+    - Decisions and Contracts
+    - High-Level Design
+    - Low-Level Design
+    - Acceptance Criteria
+    - - Verification
+      - Testing
+    - Dependencies
+    - Out of Scope
+    - Open Questions
+    - Revision History
+    epic:
+    - Outcome
+    - Scope
+    - Features
+    - Success Measures
+    - Out of Scope
+    - Open Questions
+    - Revision History
+  skills:
+    spec: decoup-fe-to-spec
+    ticket: decoup-fe-to-ticket
+checks:
+  'on':
+  - pre-delivery
+  timeout: 900
+policy:
+  install_trust:
+  - trusted
+  deny_capabilities: []
+  auto_update: false
+agents:
+- explorer
+- knowledge-curator
+- reviewer

@@ -1,0 +1,35 @@
+schema: ai-skill-os/knowledge-facts/v1
+updated_at: '2026-12-05T08:33:38+00:00'
+facts:
+- id: ci:github-actions
+  status: CONFIRMED
+  evidence: .github/workflows/ci.yml
+  sha256: 466f09de24a84c42ff89b7c0c148a3786ee90fc38538a9d83a74a01823aeb9f5
+  source: detector
+- id: framework:nextjs
+  status: CONFIRMED
+  evidence: apps/web/package.json
+  detail: dependency 'next'
+  sha256: d3248eb8b386ab7ab69018b5b3b19757211cf776074adcb59e7f751331cf0eff
+  source: detector
+- id: framework:react
+  status: CONFIRMED
+  evidence: apps/web/package.json
+  detail: dependency 'react'
+  sha256: d3248eb8b386ab7ab69018b5b3b19757211cf776074adcb59e7f751331cf0eff
+  source: detector
+- id: language:javascript
+  status: CONFIRMED
+  evidence: package.json
+  sha256: e31127ea53926c07861516a228739ab5156f48d2c8160fbb03d12c10440a4c42
+  source: detector
+- id: language:typescript
+  status: CONFIRMED
+  evidence: tsconfig.json
+  sha256: 155ac3090f1b0d4dac2dbb887f9e992eb8dee53211b64d0df48fa6af3b414a5c
+  source: detector
+- id: pm:npm
+  status: CONFIRMED
+  evidence: package-lock.json
+  sha256: 40f3737d05199aca93429eef86482af0ff96438f6c42c60e67c250625f955eac
+  source: detector

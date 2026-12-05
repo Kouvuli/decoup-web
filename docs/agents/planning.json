@@ -1,16 +1,15 @@
 {
   "scope": "frontend",
-  "specRepository": "../decoup-specs",
-  "specDirectory": "specs/frontend",
-  "specViewerBaseUrl": null,
-  "specSourceBaseUrl": "https://github.com/Kouvuli/decoup-specs/blob/537a6a2f3d192e85d85f68366964ad7512ed7d2b",
   "trello": {
-    "enabled": true,
+    "enabled": false,
     "boardId": "ari:cloud:trello::board/workspace/6a9eaa645b24ef116876592e/6aa038f34500933e295dd630",
     "listId": "ari:cloud:trello::list/workspace/6a9eaa645b24ef116876592e/6aa038fe4500933e295de607",
     "labelIds": [],
-    "draftDirectory": ".scratch/trello",
+    "draftDirectory": ".ai/knowledge/work",
     "requireApprovedSpec": true,
     "requirePublicationApproval": true
-  }
+  },
+  "specItems": ".ai/knowledge/requirements",
+  "ticketItems": ".ai/knowledge/work",
+  "specReader": "../decoup-specs (read-only view; `npm run catalog` there)"
 }
