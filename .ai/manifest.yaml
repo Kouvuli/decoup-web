@@ -25,8 +25,12 @@ skills:
   reason: core skill (always on)
 - name: documentation
   reason: core skill (always on)
+- name: docx
+  reason: added by user
 - name: domain-modeling
   reason: core skill (always on)
+- name: floorplan
+  reason: added by user
 - name: frontend-design
   reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
 - name: frontend-testing
@@ -37,12 +41,18 @@ skills:
   reason: core skill (always on)
 - name: knowledge-update
   reason: core skill (always on)
+- name: next-step
+  reason: added by user
 - name: nextjs
   reason: detected framework:nextjs (apps/web/package.json)
+- name: pdf
+  reason: added by user
 - name: performance
   reason: core skill (always on)
 - name: planning
   reason: core skill (always on)
+- name: pptx
+  reason: added by user
 - name: react
   reason: detected framework:react (apps/web/package.json)
 - name: refactoring
@@ -79,16 +89,6 @@ skills:
   reason: detected framework:react (apps/web/package.json), framework:nextjs (apps/web/package.json)
 - name: wizard
   reason: requested
-- name: next-step
-  reason: added by user
-- name: floorplan
-  reason: added by user
-- name: docx
-  reason: added by user
-- name: pdf
-  reason: added by user
-- name: pptx
-  reason: added by user
 - name: xlsx
   reason: added by user
 excluded: []
